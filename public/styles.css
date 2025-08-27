@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+body {
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #83A2FF;
+}
+
+#seleccionar-mascota {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo {
+    color: #FFD28F;
+    font-size: 50px;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #FFE3BB;
+    font-size: 40px;
+    text-align: center;
+}
+
+.tarjeta-de-mokepon {
+    display: flex;
+    width: 300px;
+    height: 160px;
+    background: #B4BDFF;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.tarjeta-de-mokepon img {
+    width: 130px;
+}
+
+.tarjetas, .tarjetas-ataques {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    display: none;
+}
+
+input:checked + label {
+    background-color: #11009E;
+}
+
+#boton-mascota {
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #83A2FF;
+    width: 340px;
+    height: 67px;
+    background: #FFD28F;
+    padding: 5px;
+    box-sizing: border-box;
+    margin: 10px;
+    border-radius: 20px;
+    font-size: 45px;
+    color: #83A2FF;
+    border: 2px solid #FFE3BB;
+    margin-top: 20px;
+}
+
+#seleccionar-ataque {
+    flex-direction: column;
+    align-items: center;
+}
+
+.boton-de-ataque {
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #B4BDFF;
+    border-radius: 20px;
+    padding: 5px;
+    box-sizing: border-box;
+    border-color: transparent;
+    width: 200px;
+    height: 70px;
+    color: white;
+    font-size: 25px;
+}
+
+#mensajes {
+    width: 280px;
+    background: #FFE3BB;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20px;
+    text-align: center;
+}
+
+#boton-reiniciar {
+    border: 2px solid #B4BDFF;
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #FFE3BB;
+}
+
+.ataque {
+    display: grid;
+    grid-template-columns: 160px 160px;
+    color: white;
+    background-color: #B4BDFF;
+    margin-top: 15px;
+    border-radius: 20px;
+}
+
+.ataques-jugador, .ataques-enemigo {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+}
+
+#ver-mapa {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#ver-mapa button {
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #83A2FF;
+    width: 140px;
+    height: 50px;
+    background: #FFD28F;
+    padding: 5px;
+    box-sizing: border-box;
+    margin: 0 2px;
+    border-radius: 20px;
+    font-size: 20px;
+    color: #83A2FF;
+    border: 2px solid #FFE3BB;
+    margin-top: 10px;
+}
+
+@media (max-width: 360px) {
+    .tarjetas {
+        flex-direction: column;
+    }
+    .tarjetas-ataques {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 458px) {
+    #ver-mapa div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
